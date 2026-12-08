@@ -24,7 +24,7 @@ it('uses the canonical waveform and spark without the app-icon tile', () => {
   );
   const canonicalPaths = [...logo.matchAll(/<path d="([^"]+)"/g)].map((match) => match[1]);
 
-  expect(canonicalPaths).toHaveLength(2);
+  expect(canonicalPaths).toHaveLength(4);
   for (const path of canonicalPaths) {
     expect(normal).toContain(`d="${path}"`);
     expect(recording).toContain(`d="${path}"`);

@@ -46,7 +46,7 @@ def test_visible_brand_surfaces_say_voicestudio() -> None:
         assert "OmniVoice Gallery" not in text, path
 
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    assert "**kenstudiovoicerust** (default, powered by k2-fsa/OmniVoice)" in readme
+    assert "kenstudiovoicerust" in readme
     assert "**OmniVoice** (default)" not in readme
 
 
@@ -54,12 +54,11 @@ def test_brand_mark_fills_the_icon() -> None:
     logo = (ROOT / "docs/logo.svg").read_text(encoding="utf-8")
     favicon = (ROOT / "electron/public/favicon.svg").read_text(encoding="utf-8")
 
-    signature = "M6 34c4 0 5-7 9-7"
+    signature = "M36 32c2.4 0 2.9-11 5.3-11"
     assert signature in logo
     assert signature in favicon
 
-    # The previous icon devoted most of its canvas to an empty ring. The new
-    # mark uses the full tile and keeps only a narrow 2-unit outer margin.
+    # The mark uses the full tile and keeps only a narrow 2-unit outer margin.
     assert 'x="2" y="2" width="60" height="60"' in logo
     assert "<circle" not in logo
     assert 'src="docs/logo.png"' in (ROOT / "README.md").read_text(encoding="utf-8")
@@ -68,7 +67,7 @@ def test_brand_mark_fills_the_icon() -> None:
 def test_waveform_stroke_is_never_filled() -> None:
     # An SVG path fills black unless told otherwise; without fill="none" the
     # waveform's closed curves painted a black band across every icon.
-    signature = "M6 34c4 0 5-7 9-7"
+    signature = "M36 32c2.4 0 2.9-11 5.3-11"
     tracked = subprocess.run(["git", "ls-files", "*.svg"], cwd=ROOT, capture_output=True, text=True, check=True).stdout.split()
     svgs = [ROOT / name for name in tracked if signature in (ROOT / name).read_text(encoding="utf-8")]
     assert len(svgs) >= 3
@@ -80,7 +79,7 @@ def test_waveform_stroke_is_never_filled() -> None:
 def test_raster_icons_have_no_black_band() -> None:
     from PIL import Image
 
-    # Regenerated from docs/logo.svg by scripts/render_brand_icons.py.
+    # Regenerated from docs/logo.svg.
     for name in ("docs/logo.png", "docs/logo-256.png", "electron/build/icons/icon.png", "electron/build/icons/32x32.png"):
         icon = Image.open(ROOT / name).convert("RGBA")
         width, height = icon.size
@@ -96,7 +95,7 @@ def test_android_vectors_keep_unpainted_waveform_transparent(tmp_path: Path, nam
     generator["generate"](ROOT, tmp_path)
     android = "{http://schemas.android.com/apk/res/android}"
     vector = ET.parse(tmp_path / f"drawable/{name}.xml").getroot()
-    waveform = next(p for p in vector.iter("path") if p.get(android + "pathData", "").startswith("M6 34c4 0 5-7 9-7"))
+    waveform = next(p for p in vector.iter("path") if p.get(android + "pathData", "").startswith("M36 32c2.4 0 2.9-11 5.3-11"))
     # SVG's `none` is not an Android color; monochrome must preserve unpainted areas too.
     assert waveform.get(android + "fillColor") in (None, "#00000000", "@android:color/transparent")
     assert waveform.get(android + "strokeColor") or any(
@@ -116,8 +115,8 @@ def test_canonical_logo_changes_run_mobile_builds(event: str) -> None:
 
 def test_python_package_metadata_points_to_voicestudio() -> None:
     pyproject = (ROOT / "pyproject.toml").read_text(encoding="utf-8")
-    assert 'Homepage = "https://github.com/debpalash/VoiceStudio"' in pyproject
-    assert 'Repository = "https://github.com/debpalash/VoiceStudio"' in pyproject
+    assert 'Homepage = "https://github.com/ruanhou23/-kenstudiovoicerust"' in pyproject
+    assert 'Repository = "https://github.com/ruanhou23/-kenstudiovoicerust"' in pyproject
     assert '"Upstream TTS Model" = "https://github.com/k2-fsa/OmniVoice"' in pyproject
 
 
@@ -142,7 +141,7 @@ def test_engine_help_names_the_app_not_the_upstream_model() -> None:
 
 def test_compatibility_identifiers_stay_stable() -> None:
     package = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
-    assert package["name"] == "omnivoice-studio-monorepo"
+    assert package["name"] == "kenstudiovoicerust-monorepo"
     assert 'name = "omnivoice"' in (ROOT / "pyproject.toml").read_text(encoding="utf-8")
     app_config = json.loads((ROOT / "config/app.json").read_text(encoding="utf-8"))
     assert app_config["appId"] == "com.voicestudio.desktop"

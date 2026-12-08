@@ -13,6 +13,9 @@ __pycache__/
 .ruff_cache/
 dist/
 build/
+!electron/build/
+electron/build/python-runtime/
+electron/build/media-tools/
 .playwright-mcp
 
 # ─────────────────────────────────────────────────────────────────────────

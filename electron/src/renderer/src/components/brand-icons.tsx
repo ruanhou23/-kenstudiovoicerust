@@ -9,25 +9,30 @@ export function VoiceStudioProIcon(props: SVGProps<SVGSVGElement>) {
   return (
     <svg viewBox="0 0 64 64" {...props}>
       <defs>
-        <linearGradient id={`${id}t`} x1="7" y1="4" x2="58" y2="62" gradientUnits="userSpaceOnUse">
-          <stop stopColor="#241E14" />
-          <stop offset="1" stopColor="#14110B" />
+        <linearGradient id={`${id}t`} x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+          <stop stopColor="#1C1917" />
+          <stop offset="1" stopColor="#0C0A09" />
         </linearGradient>
         <radialGradient
           id={`${id}w`}
           cx="0"
           cy="0"
           r="1"
-          gradientTransform="translate(49 13) rotate(132) scale(42)"
+          gradientTransform="translate(48 14) rotate(135) scale(44)"
           gradientUnits="userSpaceOnUse"
         >
-          <stop stopColor="#6B4A16" stopOpacity="0.44" />
-          <stop offset="1" stopColor="#6B4A16" stopOpacity="0" />
+          <stop stopColor="#EA580C" stopOpacity="0.38" />
+          <stop offset="1" stopColor="#EA580C" stopOpacity="0" />
         </radialGradient>
-        <linearGradient id={`${id}v`} x1="7" y1="18" x2="59" y2="46" gradientUnits="userSpaceOnUse">
-          <stop stopColor="#FFF1C9" />
-          <stop offset="0.5" stopColor="#F5C26B" />
-          <stop offset="1" stopColor="#E58F45" />
+        <linearGradient id={`${id}k`} x1="12" y1="14" x2="34" y2="50" gradientUnits="userSpaceOnUse">
+          <stop stopColor="#FEF3C7" />
+          <stop offset="0.48" stopColor="#F59E0B" />
+          <stop offset="1" stopColor="#EA580C" />
+        </linearGradient>
+        <linearGradient id={`${id}v`} x1="35" y1="18" x2="56" y2="46" gradientUnits="userSpaceOnUse">
+          <stop stopColor="#FDE68A" />
+          <stop offset="0.55" stopColor="#FB923C" />
+          <stop offset="1" stopColor="#C2410C" />
         </linearGradient>
       </defs>
       <rect x="2" y="2" width="60" height="60" rx="15" fill={`url(#${id}t)`} />
@@ -38,20 +43,36 @@ export function VoiceStudioProIcon(props: SVGProps<SVGSVGElement>) {
         height="59"
         rx="14.5"
         fill={`url(#${id}w)`}
-        stroke="#F5C26B"
-        strokeOpacity="0.45"
+        stroke="#F59E0B"
+        strokeOpacity="0.32"
       />
       <path
-        d="M6 34c4 0 5-7 9-7 5 0 4 14 9 14 5 0 4-23 9-23s4 28 9 28 4-21 9-21c4 0 5 9 8 9"
+        d="M14 16v32"
         fill="none"
-        stroke={`url(#${id}v)`}
-        strokeWidth="5.5"
+        stroke={`url(#${id}k)`}
+        strokeWidth="5.6"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
       <path
-        d="M50 9c.7 4.3 3.7 7.3 8 8-4.3.7-7.3 3.7-8 8-.7-4.3-3.7-7.3-8-8 4.3-.7 7.3-3.7 8-8Z"
-        fill="#FFE9B0"
+        d="M31 16L17 32l14 16"
+        fill="none"
+        stroke={`url(#${id}k)`}
+        strokeWidth="5.4"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M36 32c2.4 0 2.9-11 5.3-11s2.9 22 5.3 22 2.9-15 5.3-15c2 0 2.6 4 4.6 4"
+        fill="none"
+        stroke={`url(#${id}v)`}
+        strokeWidth="4.6"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M49 8.5c.6 3.5 2.9 5.8 6.4 6.4-3.5.6-5.8 2.9-6.4 6.4-.6-3.5-2.9-5.8-6.4-6.4 3.5-.6 5.8-2.9 6.4-6.4Z"
+        fill="#FDE68A"
       />
     </svg>
   );

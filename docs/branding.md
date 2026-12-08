@@ -56,11 +56,11 @@ canonical SVG elsewhere so the silhouette stays recognizable at 16–512 px.
 
 | Role | Color |
 |---|---|
-| Voice rose | `#F47FA3` |
-| Soft highlight | `#FFD0DB` |
-| Creative amber | `#F7AE73` |
-| Spark | `#FFE5B5` |
-| Plum tile | `#211B2B` → `#120F18` |
+| Rust orange | `#EA580C` |
+| Studio amber | `#F59E0B` |
+| Soft highlight | `#FEF3C7` |
+| Spark gold | `#FDE68A` |
+| Obsidian tile | `#1C1917` → `#0C0A09` |
 
 The mark may render in one color inside app chrome. Keep the waveform and spark
 together; do not put text inside the icon or add another enclosing ring.

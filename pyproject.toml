@@ -274,10 +274,10 @@ omnivoice-demo = "omnivoice.cli.demo:main"
 omnivoice-dub = "omnivoice.cli.dub:main"
 
 [project.urls]
-Homepage = "https://github.com/debpalash/VoiceStudio"
-Repository = "https://github.com/debpalash/VoiceStudio"
-Documentation = "https://github.com/debpalash/VoiceStudio/tree/main/docs"
-"Bug Tracker" = "https://github.com/debpalash/VoiceStudio/issues"
+Homepage = "https://github.com/ruanhou23/-kenstudiovoicerust"
+Repository = "https://github.com/ruanhou23/-kenstudiovoicerust"
+Documentation = "https://github.com/ruanhou23/-kenstudiovoicerust/tree/main/docs"
+"Bug Tracker" = "https://github.com/ruanhou23/-kenstudiovoicerust/issues"
 "Upstream TTS Model" = "https://github.com/k2-fsa/OmniVoice"
 
 [tool.uv.sources]
