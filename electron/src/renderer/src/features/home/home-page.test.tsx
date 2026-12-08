@@ -191,11 +191,11 @@ it('credits qualifying contributors and opens their GitHub profiles externally',
   const all = screen.getByRole('link', { name: 'homeUi.allContributors' });
   expect(all).toHaveAttribute(
     'href',
-    'https://github.com/debpalash/VoiceStudio/graphs/contributors',
+    `${REPO_URL}/graphs/contributors`,
   );
   fireEvent.click(all);
   expect(files.openExternal).toHaveBeenCalledWith(
-    'https://github.com/debpalash/VoiceStudio/graphs/contributors',
+    `${REPO_URL}/graphs/contributors`,
   );
   for (const { login } of shown) {
     if (login === 'debpalash' || login === 'velixio') continue;

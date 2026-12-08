@@ -4,29 +4,29 @@
 # Settings that cannot live in code: docs/maintainers/repository-settings.md
 
 # Governance and CI
-/.github/CODEOWNERS                    @debpalash
-/.github/workflows/                    @debpalash
-/.github/scripts/                      @debpalash
+/.github/CODEOWNERS                    @ruanhou23
+/.github/workflows/                    @ruanhou23
+/.github/scripts/                      @ruanhou23
 
 # Licensing and contributor agreements
-/LICENSE                               @debpalash
-/LICENSE-NOTICE.md                     @debpalash
-/.github/CLA-*.md                      @debpalash
-/.github/CCLA-*.md                     @debpalash
+/LICENSE                               @ruanhou23
+/LICENSE-NOTICE.md                     @ruanhou23
+/.github/CLA-*.md                      @ruanhou23
+/.github/CCLA-*.md                     @ruanhou23
 
 # Release, packaging, and container builds
-/electron/electron-builder.config.mjs  @debpalash
-/electron/build/                       @debpalash
-/electron/scripts/embed-appimage-update.mjs @debpalash
-/scripts/prepare_electron_release.py   @debpalash
-/scripts/check_electron_release_assets.py @debpalash
-/scripts/verify-macos-signing.sh       @debpalash
-/deploy/                               @debpalash
-/docs/RELEASING.md                     @debpalash
+/electron/electron-builder.config.mjs  @ruanhou23
+/electron/build/                       @ruanhou23
+/electron/scripts/embed-appimage-update.mjs @ruanhou23
+/scripts/prepare_electron_release.py   @ruanhou23
+/scripts/check_electron_release_assets.py @ruanhou23
+/scripts/verify-macos-signing.sh       @ruanhou23
+/deploy/                               @ruanhou23
+/docs/RELEASING.md                     @ruanhou23
 
 # Version source, its mirrors, and lockfiles
-/package.json                          @debpalash
-/pyproject.toml                        @debpalash
-/backend/core/version.py               @debpalash
-/bun.lock                              @debpalash
-/uv.lock                               @debpalash
+/package.json                          @ruanhou23
+/pyproject.toml                        @ruanhou23
+/backend/core/version.py               @ruanhou23
+/bun.lock                              @ruanhou23
+/uv.lock                               @ruanhou23

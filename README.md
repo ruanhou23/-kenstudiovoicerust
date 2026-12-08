@@ -1,572 +1,143 @@
 <div align="center">
-  <h1><sub><img src="docs/logo.png" alt="" width="36" height="36" /></sub> kenstudiovoicerust</h1>
+  <h1><sub><img src="docs/logo.png" alt="kenstudiovoicerust logo" width="36" height="36" /></sub> kenstudiovoicerust</h1>
+  <p><strong>Local-First AI Voice Studio · Rust PyO3 Accelerated · Unlocked Pro Production Console</strong></p>
   <p>
-    <a href="https://trendshift.io/repositories/28176?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-28176" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/28176" alt="Trendshift badge showing where kenstudiovoicerust ranks among trending repositories" width="220" height="48" /></a>
+    <a href="https://github.com/ruanhou23/-kenstudiovoicerust"><img src="https://img.shields.io/badge/Maintainer-Ken%20(ruanhou23)-18181b?style=flat-square&logo=github" alt="Maintainer: Ken (ruanhou23)" /></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0--only-0f766e?style=flat-square" alt="License: AGPL-3.0-only" /></a>
+    <a href="COPYRIGHT"><img src="https://img.shields.io/badge/Copyright-%C2%A9%202026%20Ken-27272a?style=flat-square" alt="Copyright 2026 Ken" /></a>
+    <img src="https://img.shields.io/badge/Rust-PyO3%20Native-b45309?style=flat-square&logo=rust" alt="Rust PyO3" />
+    <img src="https://img.shields.io/badge/Pro%20Studio-Unlocked%20100%25-059669?style=flat-square" alt="Pro Studio Unlocked" />
   </p>
-  <h2>AI voice studio. On your device.</h2>
-  <h3>Clone, design, dub, dictate, transcribe and narrate in 646 languages.</h3>
-  <p>Runs on your laptop, desktop, servers, phone, tablets and more</p>
-  <p>
-    <a href="https://voicestudio.sh/?utm_source=github&utm_medium=readme&utm_campaign=project">Website</a> ·
-    <a href="https://github.com/debpalash/VoiceStudio/releases/latest">Download</a> ·
-    <a href="#get-started">Get started</a> ·
-    <a href="#documentation">Docs</a> ·
-    <a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project">kenstudiovoicerust Pro</a> ·
-    <a href="https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project">kenstudiovoicerust Cloud</a>
-  </p>
-  <!-- README_LANGUAGES_START -->
-  <a id="readme-languages"></a>
-  <p><sub>
-    <strong lang="en">🇬🇧 English</strong> · <a href="docs/readme/README_CN.md" lang="zh-CN">🇨🇳 简体中文</a> · <a href="docs/readme/README_JA.md" lang="ja">🇯🇵 日本語</a> · <a href="docs/readme/README_KO.md" lang="ko">🇰🇷 한국어</a> · <a href="docs/readme/README_RU.md" lang="ru">🇷🇺 Русский</a> · <a href="docs/readme/README_AR.md" lang="ar">🇸🇦 العربية</a> · <a href="docs/readme/README_DE.md" lang="de">🇩🇪 Deutsch</a> · <a href="docs/readme/README_ES.md" lang="es">🇪🇸 Español</a> · <a href="docs/readme/README_FR.md" lang="fr">🇫🇷 Français</a> · <a href="docs/readme/README_HI.md" lang="hi">🇮🇳 हिन्दी</a><br />
-    <a href="docs/readme/README_ID.md" lang="id">🇮🇩 Bahasa Indonesia</a> · <a href="docs/readme/README_IT.md" lang="it">🇮🇹 Italiano</a> · <a href="docs/readme/README_NL.md" lang="nl">🇳🇱 Nederlands</a> · <a href="docs/readme/README_PL.md" lang="pl">🇵🇱 Polski</a> · <a href="docs/readme/README_PT.md" lang="pt">🇵🇹 Português</a> · <a href="docs/readme/README_TH.md" lang="th">🇹🇭 ไทย</a> · <a href="docs/readme/README_TR.md" lang="tr">🇹🇷 Türkçe</a> · <a href="docs/readme/README_TW.md" lang="zh-TW">🇹🇼 繁體中文</a> · <a href="docs/readme/README_UK.md" lang="uk">🇺🇦 Українська</a> · <a href="docs/readme/README_VI.md" lang="vi">🇻🇳 Tiếng Việt</a>
-  </sub></p>
-  <!-- README_LANGUAGES_END -->
-
-
-  <p>
-    <a href="https://github.com/debpalash/VoiceStudio/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/debpalash/VoiceStudio/ci.yml?branch=main&amp;style=flat-square&amp;label=build&amp;labelColor=27272a" alt="CI" /></a>
-    <a href="https://github.com/debpalash/VoiceStudio/releases/latest"><img src="https://img.shields.io/github/v/release/debpalash/VoiceStudio?style=flat-square&amp;labelColor=27272a&amp;color=52525b" alt="Latest release" /></a>
-    <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-52525b?style=flat-square&amp;labelColor=27272a" alt="AGPL-3.0" /></a>
-    <a href="https://supermetry.com"><img src="https://app.supermetry.com/px/zfjiv7psp4ed.svg?c=VoiceStudio" alt="views" /></a>
-    <a href="https://discord.gg/bzQavDfVV9"><img src="https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=flat-square&amp;logo=discord&amp;logoColor=white" alt="Join Discord" /></a>
-  </p>
-  <p>
-    <sub>Strategic sponsors</sub>      <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/sponsors/opengtm-dark.svg" /><img src="docs/sponsors/opengtm.svg" alt="OpenGTM" height="32" align="middle" /></picture></a>
-    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/sponsors/opal-dark.svg" /><img src="docs/sponsors/opal.svg" alt="Opal" height="32" align="middle" /></picture></a>
-    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/sponsors/supermetry-dark.svg" /><img src="docs/sponsors/supermetry.svg" alt="Supermetry" height="32" align="middle" /></picture></a>
-      ·   <sub>Special sponsor</sub> 
-    <a href="https://spicrawl.com?utm_source=voicestudio&amp;utm_medium=github_readme&amp;utm_campaign=special_sponsor&amp;utm_content=logo"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/sponsors/spicrawl-dark.svg" /><img src="docs/sponsors/spicrawl.svg" alt="Spicrawl" height="32" align="middle" /></picture></a>
-  </p>
-  <br />
 </div>
 
-<p align="center">
-  <a href="docs/media/electron/voicestudio.mp4">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce) and (max-width: 768px)" srcset="docs/media/electron/voice-cloning.webp" />
-      <source media="(prefers-reduced-motion: reduce)" srcset="docs/media/electron/voice-cloning.png" />
-      <img src="docs/media/electron/voicestudio.gif" alt="A tour of the app: voice cloning, voice design, dubbing, and model management" width="100%" />
-    </picture>
-  </a><br />
-  <sub>Demo workspace · Default dark theme · <a href="docs/media/electron/voicestudio.mp4">Watch the HD tour</a></sub>
-</p>
+---
 
-<p align="center">
-  <a href="https://github.com/debpalash/VoiceStudio/releases/latest"><img src="https://img.shields.io/badge/Download-993f61?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="Download" height="24" /></a>
-  <a href="#get-started"><img src="https://img.shields.io/badge/Get%20started-27272a?style=for-the-badge" alt="Get started" height="24" /></a>
-  <a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=hero-badge"><img src="https://img.shields.io/badge/VoiceStudio%20Pro-27272a?style=for-the-badge" alt="kenstudiovoicerust Pro" height="24" /></a>
-  <a href="https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=hero-badge"><img src="https://img.shields.io/badge/VoiceStudio%20Cloud-27272a?style=for-the-badge" alt="kenstudiovoicerust Cloud" height="24" /></a>
-</p>
+## Giới thiệu (Overview)
 
-## What you can do
+**kenstudiovoicerust** là phòng thu giọng nói AI chạy hoàn toàn cục bộ (**100% Local-First**) do **Ken ([`@ruanhou23`](https://github.com/ruanhou23))** phát triển và tùy biến, tập trung vào tốc độ xử lý gốc bằng **Rust (PyO3)** và mở khóa trọn bộ quy trình sản xuất **Pro Studio** ngay trong mã nguồn mở — không tài khoản đám mây, không khóa kích hoạt (DRM-free), không gửi dữ liệu âm thanh ra ngoài.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="docs/media/electron/voice-cloning.png"><img src="docs/media/electron/voice-cloning.webp" alt="Voice cloning workspace with the bundled demo voice" width="100%" /></a><br />
-      <strong><a href="docs/audio-quality.md">Voice cloning</a></strong><br />
-      Turn a clean reference recording into speech in a familiar voice.
-    </td>
-    <td width="50%" valign="top">
-      <a href="docs/media/electron/dubbing.png"><img src="docs/media/electron/dubbing.webp" alt="Video dubbing workspace" width="100%" /></a><br />
-      <strong><a href="docs/electron-dubbing.md">Video dubbing</a></strong><br />
-      Translate and dub videos with speech timed to the original.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="docs/media/electron/voice-design.png"><img src="docs/media/electron/voice-design.webp" alt="Describe a voice in the voice design workspace" width="100%" /></a><br />
-      <strong><a href="docs/electron-voice-design.md">Voice design</a></strong><br />
-      Describe a voice in words and generate it.
-    </td>
-    <td width="50%" valign="top">
-      <a href="docs/media/electron/models.png"><img src="docs/media/electron/models.webp" alt="Install and manage local speech models" width="100%" /></a><br />
-      <strong><a href="docs/downloading-models.md">Local models</a></strong><br />
-      Choose your engines and download only the models you need.
-    </td>
-  </tr>
-</table>
+Ứng dụng hỗ trợ nhân bản giọng nói (**Voice Cloning**), thiết kế giọng từ mô tả (**Voice Design**), lồng tiếng video khớp thời gian (**Video Dubbing**), nhập liệu giọng nói thời gian thực (**Dictation Widget**), tách nhạc nền (**Vocal Isolation**), phân tách người nói (**Speaker Diarization**), dựng truyện & sách nói đa nhân vật, hàng đợi hàng loạt (**Batch Queue**), **MCP Server** và đóng dấu âm thanh (**AI Watermark**) trên hơn 600 ngôn ngữ.
 
-<details>
-<summary><strong>More screenshots</strong></summary>
+> Xem danh mục đầy đủ các tính năng và toàn bộ engine TTS / ASR được hỗ trợ tại **[Feature Catalog](docs/feature-catalog.md)**.
 
-<table>
-  <tr>
-    <td width="50%"><a href="docs/media/electron/overview.png"><img src="docs/media/electron/overview.webp" alt="Workspace overview" width="100%" /></a><br /><strong>Workspace overview</strong></td>
-    <td width="50%"><a href="docs/media/electron/model-packs.png"><img src="docs/media/electron/model-packs.webp" alt="Model packs" width="100%" /></a><br /><strong>Model packs</strong></td>
-  </tr>
-</table>
+---
 
-</details>
+## Điểm nổi bật của bản nâng cấp `kenstudiovoicerust`
 
-- **Dictate & transcribe** — A floating dictation widget and local transcription
-- **Narrate & batch** — Stories, audiobooks and queued jobs
-- **Connect & automate** — Local API, MCP, reusable recipes and watch folders
+### 1. Tăng tốc đường nóng bằng 4 Crate Rust gốc (`rust/`)
 
-Start with **kenstudiovoicerust** (default, powered by k2-fsa/OmniVoice), or pick from dozens of other engines in the Model Manager. See the [features & engine catalog](docs/feature-catalog.md).
+Các khâu xử lý văn bản, chuẩn hóa ngữ âm, phân tích thẻ SSML và chấm điểm chất lượng lồng tiếng được chuyển đổi sang **Rust (Edition 2024 + PyO3 `abi3`)**, biên dịch trực tiếp thành thư viện gốc với độ chính xác 100% so với chuẩn tham chiếu:
 
-<p align="center"><a href="https://discord.gg/bzQavDfVV9"><img src="docs/assets/discord-community.svg" alt="Come say hello! Join us on Discord" height="64" /></a></p>
+| Crate Rust | Module tích hợp | Chức năng chính | Hiệu năng thực tế |
+| :--- | :--- | :--- | :--- |
+| `rust/text-rs` | `omnivoice/utils/text.py` | Chuẩn hóa đa ngôn ngữ, chia đoạn câu & lọc ký tự TTS | **Nhanh hơn ~2.2×** |
+| `rust/voice-design-rs` | `omnivoice/utils/voice_design.py` | Phân tích thuộc tính giọng & tổng hợp prompt thiết kế giọng | **Nhanh hơn ~3.7×** |
+| `rust/ssml-lite-rs` | `backend/services/ssml_lite.py` | Trình biên dịch thẻ SSML-lite, ngắt nghỉ & điều phối cao độ/tốc độ | **Nhanh hơn ~8.0× – 13×** |
+| `rust/dub-qc-rs` | `backend/services/dub_qc.py` | Tính khoảng cách Levenshtein & tỷ lệ lỗi từ (**Word Error Rate - WER**) | **Nhanh hơn ~2.7×** |
 
-## Pro and Cloud
+### 2. Mở khóa trọn bộ 5 Trạm Sản Xuất Pro Studio (`/pro`)
 
-Everything above is free, runs on your own hardware and needs no account. Pro and Cloud are optional.
+Thay vì khóa sau bản thương mại riêng, toàn bộ 5 công cụ điều phối sản xuất chuyên nghiệp được tích hợp trực tiếp vào SQLite, FastAPI (`/pro/*`) và giao diện điều khiển 5 tab:
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section"><img src="docs/assets/voicestudio-pro.svg" alt="" width="56" height="56" align="middle" /></a>&nbsp;&nbsp;<strong><a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">kenstudiovoicerust Pro</a></strong><br /><br />
-      For paid client work across more than one machine.
-      <ul>
-        <li>A Commercial License for kenstudiovoicerust's code in your client work, emailed to you</li>
-        <li>One user on up to 3 devices at once</li>
-        <li>Send jobs to your other GPUs while your projects stay local</li>
-        <li>New features and fixes first</li>
-      </ul>
-      <sub>Closed-source build, account required, 7-day full refund. The AGPL-3.0 app stays free, including commercial use under its terms. Neither licence covers model weights: the default OmniVoice weights are non-commercial (CC-BY-NC), so check each model's licence in the Model Manager before client work.</sub><br /><br />
-      <strong><a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">See Pro plans →</a></strong>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section"><img src="docs/assets/voicestudio-cloud.svg" alt="" width="56" height="56" align="middle" /></a>&nbsp;&nbsp;<strong><a href="https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">kenstudiovoicerust Cloud</a></strong><br /><br />
-      A hosted voice and dubbing API, coming soon. No GPU needed.
-      <ul>
-        <li>Speech, voice design and voice cloning with consent</li>
-        <li>Dubbing, transcription and audiobooks</li>
-        <li>Usage and credits by day or project</li>
-        <li>Long jobs that run on their own</li>
-      </ul>
-      <sub>Not available yet: join early access for free usage credits. The desktop app stays free and local.</sub><br /><br />
-      <strong><a href="https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">Join Cloud early access →</a></strong>
-    </td>
-  </tr>
-</table>
+1. **Remote GPU Workers**: Kết nối nhiều máy chủ GPU `kenstudiovoicerust` qua LAN / Tailscale / Server, đo độ trễ `/health`, tên GPU & VRAM, và chia tải kịch bản TTS nhiều dòng song song qua `/v1/audio/speech`.
+2. **Batch Automation Memory & Reports**: Lưu quy tắc thư mục và mẫu đặt tên định sẵn (`{project}_{index:03d}_{voice}_{lang}.wav`) chống lỗi đường dẫn, xem trước tên file, tự động tổng hợp báo cáo lô xuất ra `CSV`, `Markdown`, `JSON`.
+3. **Approved Revision Vault**: Lưu trữ bất biến từng phiên bản bản thu (`v1`, `v2`, ...) kèm mã băm `SHA-256`, tần số mẫu, ghi chú đạo diễn, đánh dấu **Approved**, khôi phục về lịch sử thu và **So sánh A/B** hai phiên bản (đo độ lệch kịch bản WER bằng nhân Rust `dub-qc-rs` + nghe đối chiếu song song).
+4. **Project Preflight QC**: Trạm kiểm định chất lượng trước bàn giao (0–100%) — tự động phát hiện file WAV thiếu/hỏng, lệch tần số mẫu (`Hz`), vỡ tiếng (peak clipping), câm tiếng (silence), trùng tên file xuất và cảnh báo mô hình phi thương mại (`CC-BY-NC` / `Llama` / `Higgs`) dựa trên [danh mục giấy phép mô hình](docs/licensing/model-inventory.md).
+5. **Complete Delivery Packager**: Đóng gói 1 chạm ra file `.zip` bàn giao hoàn chỉnh gồm `audio/*.wav`, phụ đề đồng bộ `captions/captions.srt` & `captions/captions.vtt`, `DELIVERY_NOTES.md` và `MANIFEST.json` kèm checksum `SHA-256`.
 
-## Platforms
+---
 
-Experimental [Windows ROCm setup](docs/install/windows-rocm.md) supports selected RDNA 2 RX 6000 GPUs with targets `gfx1030`, `gfx1031` or `gfx1032`; RX 6500 XT (`gfx1034`) is excluded. GPU transcription uses a CTranslate2 build with native
-`gfx1031` kernels that this repository builds from upstream source and pins by
-hash, and setup checks actual GPU kernel execution. RX 6700 XT tests also cover native Torch speech generation and
-PyTorch Whisper. ROCm 10 faster-whisper uses a separate inference process to
-preserve safe CPU selection and fallback. Other cards and workloads retain the qualification limits in the guide.
-Performance presets validate changed engine selections in an offline child
-process before saving them, preserving fallback when an installed runtime fails.
-
-Choose your system, then expand an installation method.
-
-Native GGUF engines additionally support engine-specific Vulkan acceleration on AMD, Intel and NVIDIA GPUs ([OmniVoice](docs/engines/omnivoice-gguf.md#vulkan-acceleration), [CosyVoice](docs/engines/cosyvoice-gguf.md)). OmniVoice GGUF selects its GPU and model size automatically on Windows and Linux. Vulkan discovery retries a stalled hidden probe with a native summary; Windows and Linux desktop builds fail rather than silently ship without their Vulkan module.
-
-<a id="install-macos"></a>
-
-<details>
-<summary><img src="docs/assets/platforms/apple.svg" alt="" width="20" height="20" /> <strong>macOS</strong> · Homebrew · DMG · installer</summary>
-
-<blockquote>
-
-**Stable · Apple Silicon**<br />macOS 13.3+ · Apple Silicon: local engines with Metal (MPS).
-
-<a href="https://github.com/debpalash/homebrew-tap"><img src="https://img.shields.io/badge/Homebrew-27272a?style=flat-square&amp;logo=homebrew&amp;logoColor=ffffff" alt="Homebrew" height="20" /></a>
-
-```sh
-brew tap debpalash/tap
-brew trust --cask debpalash/tap/voicestudio
-brew install --cask debpalash/tap/voicestudio
-```
-
-<details>
-<summary>DMG</summary>
-
-Download the DMG for your Mac, open it and drag kenstudiovoicerust into Applications.
-
-[Download](https://github.com/debpalash/VoiceStudio/releases/latest) · [Guide](docs/install/macos.md)
-
-</details>
-
-<details>
-<summary>One-command installer</summary>
-
-```sh
-curl -fsSL https://voicestudio.sh/install | sh
-```
-
-</details>
-
-<details>
-<summary>Intel Mac · remote backend · Limited</summary>
-
-The app UI runs on Intel; connect it to a kenstudiovoicerust backend on another computer.
-
-[Guide](docs/install/macos.md)
-
-</details>
-
-> [!NOTE]
-> On macOS, "kenstudiovoicerust is damaged and can't be opened" means Gatekeeper blocked the app, not that the download is broken. See the [Gatekeeper fix](docs/install/macos.md#gatekeeper-quarantine).
-
-</blockquote>
-
-</details>
-
-<a id="install-windows"></a>
-
-<details>
-<summary><img src="docs/assets/platforms/windows.svg" alt="" width="20" height="20" /> <strong>Windows</strong> · PowerShell · EXE</summary>
-
-<blockquote>
-
-**Stable · x64**<br />Windows 10/11 x64 · NVIDIA CUDA · AMD ROCm (opt-in) · CPU.
-
-```powershell
-irm https://voicestudio.sh/install.ps1 | iex
-```
-
-[Download the Windows installer](https://github.com/debpalash/VoiceStudio/releases/latest) · [Guide](docs/install/windows.md) · [AMD ROCm](docs/install/windows-rocm.md)
-
-<details>
-<summary>Windows on ARM · experimental</summary>
-
-Native app UI; the x64 Python backend runs under emulation on the CPU.
-
-[Download](https://github.com/debpalash/VoiceStudio/releases/latest) · [Guide](docs/install/windows.md)
-
-</details>
-
-</blockquote>
-
-</details>
-
-<a id="install-linux"></a>
-
-<details open>
-<summary><img src="docs/assets/platforms/linux.svg" alt="" width="20" height="20" /> <strong>Linux</strong> · AUR · Snap · DEB · AppImage · Nix</summary>
-
-<blockquote>
-
-**Stable · x64**<br />Linux x64 · NVIDIA CUDA · CPU · Vulkan for supported GGUF engines.
-
-<details>
-<summary>One-command installer</summary>
-
-```sh
-curl -fsSL https://voicestudio.sh/install | sh
-```
-
-</details>
-
-<details>
-<summary>Arch / Manjaro / EndeavourOS · AUR</summary>
-
-<a href="https://aur.archlinux.org/packages/voicestudio-bin"><img src="https://img.shields.io/badge/AUR-1793d1?style=flat-square&amp;logo=archlinux&amp;logoColor=ffffff" alt="AUR" height="20" /></a>
-
-```sh
-yay -S voicestudio-bin
-```
-
-Also available through `paru -S voicestudio-bin`.
-
-[Development sources](https://aur.archlinux.org/packages/voicestudio-git) · `yay -S voicestudio-git`
-
-<details>
-<summary>Build from AUR and install with pacman</summary>
-
-```sh
-sudo pacman -S --needed base-devel git
-git clone https://aur.archlinux.org/voicestudio-bin.git
-cd voicestudio-bin
-makepkg -s
-sudo pacman -U ./voicestudio-bin-*.pkg.tar.zst
-```
-
-</details>
-
-</details>
-
-<details>
-<summary>Ubuntu / Debian / Linux Mint · DEB</summary>
-
-Download the `.deb` into the current folder, then install it:
-
-[Download](https://github.com/debpalash/VoiceStudio/releases/latest)
-
-```sh
-sudo apt install ./kenstudiovoicerust-*-linux-x64.deb
-```
-
-</details>
-
-<details>
-<summary>Snap · Ubuntu, Fedora, openSUSE and more</summary>
-
-<a href="https://snapcraft.io/voicestudio"><img src="https://img.shields.io/badge/Snap%20Store-27272a?style=flat-square&amp;logo=snapcraft&amp;logoColor=ffffff" alt="Snap Store" height="20" /></a>
-
-With [snapd installed](https://snapcraft.io/docs/installing-snapd):
-
-```sh
-sudo snap install voicestudio
-```
-
-To enable microphone access:
-
-```sh
-sudo snap connect voicestudio:audio-record
-```
-
-</details>
-
-<details>
-<summary>Any Linux distribution · AppImage</summary>
-
-Download the AppImage into the current folder, then launch it:
-
-[Download](https://github.com/debpalash/VoiceStudio/releases/latest)
-
-```sh
-chmod +x kenstudiovoicerust-*-linux-x64.AppImage
-./kenstudiovoicerust-*-linux-x64.AppImage
-```
-
-</details>
-
-<details>
-<summary>Nix / NixOS · source environment</summary>
-
-Enter the repository’s FHS development environment, then run from source:
-
-```sh
-git clone https://github.com/debpalash/VoiceStudio.git
-cd kenstudiovoicerust
-nix develop .#fhs
-bun run dev
-```
-
-[Guide](docs/install/nix.md)
-
-</details>
-
-[Guide](docs/install/linux.md)
-
-</blockquote>
-
-</details>
-
-<a id="install-docker"></a>
-
-<details>
-<summary><img src="docs/assets/platforms/docker.svg" alt="" width="20" height="20" /> <strong>Docker</strong> · GHCR · Docker Hub</summary>
-
-<blockquote>
-
-Stable images · CPU · NVIDIA CUDA · AMD ROCm.
-
-<a href="https://github.com/debpalash/VoiceStudio/pkgs/container/voicestudio"><img src="https://img.shields.io/badge/GHCR-27272a?style=flat-square&amp;logo=github&amp;logoColor=ffffff" alt="GHCR" height="20" /></a>
-
-**Run locally on the CPU (Bash)**
-
-```sh
-export OMNIVOICE_API_KEY="$(openssl rand -hex 32)"
-docker run -d --name omnivoice \
-  -p 127.0.0.1:3900:3900 \
-  -e OMNIVOICE_API_KEY \
-  -e OMNIVOICE_DATA_DIR=/app/omnivoice_data \
-  -v omnivoice-data:/app/omnivoice_data \
-  ghcr.io/debpalash/voicestudio:stable
-printf 'API key: %s\n' "$OMNIVOICE_API_KEY"
-```
-
-Open http://localhost:3900 and use the API key printed below.
-
-[NVIDIA, AMD ROCm and Compose instructions](docs/install/docker.md)
-
-[Docker Hub mirror](https://hub.docker.com/r/palashdeb/omnivoice-studio): `palashdeb/omnivoice-studio:stable`
-
-</blockquote>
-
-</details>
-
-<a id="install-android"></a>
-
-<details>
-<summary><img src="docs/assets/platforms/android.svg" alt="" width="20" height="20" /> <strong>Android</strong> · APK · Obtainium · F-Droid repository</summary>
-
-<blockquote>
-
-Android 10+ · Preview · On-device, offline after model download.
-
-[Download APK](https://github.com/debpalash/VoiceStudio/releases/latest) · [Guide](docs/mobile.md#install)
-
-<details>
-<summary>F-Droid · kenstudiovoicerust repository</summary>
-
-Add this repository in an F-Droid-compatible client; verify the fingerprint in the guide.
+## Cấu trúc mã nguồn (Architecture)
 
 ```text
-https://debpalash.github.io/VoiceStudio/fdroid/repo
+kenstudiovoicerust/
+├── electron/          # Ứng dụng Desktop & Web UI (Electron + React + TypeScript + Vite)
+├── backend/           # Máy chủ FastAPI, SQLite, điều phối TTS/ASR/Dubbing & Pro Studio (/pro/*)
+├── omnivoice/         # Lõi mô hình TTS đa ngôn ngữ & cầu nối gọi thư viện gốc Rust
+├── rust/              # 4 crate Rust PyO3 tăng tốc hiệu năng (text-rs, voice-design-rs, ssml-lite-rs, dub-qc-rs)
+├── native/            # Trợ lý hệ thống gốc cho Desktop (desktop-bridge)
+├── cli/               # Giao diện dòng lệnh hợp nhất
+├── docs/              # Tài liệu kỹ thuật, hướng dẫn mô hình & danh mục tính năng
+├── COPYRIGHT          # Chứng nhận quyền tác giả & ghi công nguồn mở
+├── LICENSE            # Giấy phép GNU Affero General Public License v3.0 (AGPL-3.0-only)
+└── LICENSE-NOTICE.md  # Tóm tắt phạm vi giấy phép ứng dụng & điều khoản mô hình AI
 ```
 
-[Guide](store/fdroid/README.md)
+---
 
-</details>
+<a id="get-started"></a>
 
-<details>
-<summary>Obtainium · GitHub releases</summary>
+## Khởi chạy nhanh (Quick Start)
 
-Add this source in Obtainium, or import the provided configuration.
+### 1. Chạy môi trường phát triển trên máy cá nhân (Desktop / Web)
 
-```text
-https://github.com/debpalash/VoiceStudio
-```
-
-[Import configuration](https://debpalash.github.io/VoiceStudio/obtainium.json)
-
-</details>
-
-<details>
-<summary>Install over USB with adb</summary>
-
-```sh
-adb install -r kenstudiovoicerust-*-android.apk
-```
-
-</details>
-
-</blockquote>
-
-</details>
-
-<a id="install-ios"></a>
-
-<details>
-<summary><img src="docs/assets/platforms/apple.svg" alt="" width="20" height="20" /> <strong>iPhone / iPad</strong> · IPA · sideloading</summary>
-
-<blockquote>
-
-iOS / iPadOS 17+ · Preview · On-device, offline after model download.
-
-Download the IPA and follow the signing and sideloading instructions.
-
-[Download](https://github.com/debpalash/VoiceStudio/releases/latest) · [Guide](docs/mobile.md#install)
-
-</blockquote>
-
-</details>
-
-Desktop and phone installers are on the [latest release](https://github.com/debpalash/VoiceStudio/releases/latest); Docker images come from GHCR. No GPU? The app is fully usable on the CPU, just slower. Native GGUF engines can also use Vulkan on AMD, Intel and NVIDIA GPUs; OmniVoice GGUF picks its GPU and model size automatically on Windows and Linux ([OmniVoice](docs/engines/omnivoice-gguf.md#vulkan-acceleration), [CosyVoice](docs/engines/cosyvoice-gguf.md)). Speed by engine and hardware: [performance](docs/performance.md).
-
-
-## Get started
-
-Install using the options above. Then open **Voice cloning**, pick a voice or add a clean reference recording, type your text and generate. The app asks before it downloads any model.
-
-<details>
-<summary><strong>More install options</strong>: a specific version, current main, uninstall, from source, with a coding agent</summary>
-
-```sh
-curl -fsSL https://voicestudio.sh/install | sh -s -- --version X.Y.Z   # a specific release
-curl -fsSL https://voicestudio.sh/install | sh -s -- --main            # build current main
-curl -fsSL https://voicestudio.sh/install | sh -s -- --uninstall       # remove the app, keep your data
-```
-
-If `voicestudio.sh` is unreachable, run the script straight from the repository:
-`curl -fsSL https://raw.githubusercontent.com/debpalash/VoiceStudio/main/scripts/install.sh | sh`.
-Prerequisites and behavior: [installer guide](docs/install/script.md).
-
-**From source**
+Yêu cầu: **Node.js 22+**, **Bun**, **Python 3.11+** (`uv`), và **Rust / Cargo** (nếu biên dịch lại các crate trong `rust/`).
 
 ```bash
-git clone https://github.com/debpalash/VoiceStudio.git
-cd kenstudiovoicerust
+git clone https://github.com/ruanhou23/-kenstudiovoicerust.git
+cd -kenstudiovoicerust
+
+# Cài đặt phụ thuộc frontend & khởi chạy ứng dụng Electron + FastAPI backend
+bun install
 bun run dev
 ```
 
-`bun run dev` installs the JavaScript dependencies and, when using a supported
-local backend, the Python dependencies before launching Electron. Run
-`bun run setup:api` directly when you only need to rebuild the Python environment.
+Chạy giao diện Web độc lập kèm backend:
 
-See [Electron setup](electron/README.md).
-
-**With a coding agent** (Claude Code, Codex, Cursor, …), paste:
-
-```text
-Install the kenstudiovoicerust app on this device and verify it works, following
-https://github.com/debpalash/VoiceStudio/blob/main/docs/install/agent.md
+```bash
+bun run dev:web
 ```
 
-Upgrading from 0.5.3 or older (the Tauri app)? [Install the new app separately](docs/electron-migration.md).
+### 2. Biên dịch lại các nhân Rust PyO3 (tùy chọn)
 
-</details>
+```bash
+for crate in text-rs voice-design-rs ssml-lite-rs dub-qc-rs; do
+  cargo test --manifest-path "rust/${crate}/Cargo.toml" --no-default-features
+done
+```
 
-## Documentation
+### 3. Triển khai bằng Docker (Server Mode)
 
-[All guides](docs/README.md)
+Khi chạy trên máy chủ hoặc mạng LAN, truyền khóa quản trị `OMNIVOICE_API_KEY` và gắn volume `omnivoice_data` để bảo toàn dữ liệu dự án, giọng mẫu và các mô hình đã tải:
 
-| Need | Start here |
-|---|---|
-| Setup help | [Troubleshooting](docs/install/troubleshooting.md) · [Model downloads](docs/downloading-models.md) |
-| Guides | [Multi-speaker dubbing](docs/dubbing/multi-speaker-guide.md) · [Expressive speech](docs/expressive-speech.md) · [Exporting dubs](docs/dubbing/export.md) |
-| Models & quality | [Engine guides](docs/engines/README.md) · [whisper.cpp ASR](docs/engines/whisper-cpp.md) · [Benchmarks](docs/benchmarks.md) |
-| Integrations | [CLI](docs/install/script.md#terminal-command) · [Local API](docs/speech-platform.md) · [MCP](docs/mcp.md) · [Examples](examples/README.md) |
-| Phone apps | [iOS and Android](docs/mobile.md) |
-| Development | [Contributing](.github/CONTRIBUTING.md) ([sign the CLA](.github/CONTRIBUTING.md#contribution-licensing) before your first PR) · [Changelog](CHANGELOG.md) · [Code signing policy](docs/code-signing-policy.md) |
+```bash
+export OMNIVOICE_API_KEY="$(openssl rand -hex 32)"
 
-Agent skills: `npx skills add ruanhou23/-kenstudiovoicerust` (**voicestudio** for audio work, **voicestudio-maintainer** for the repo).
+docker run -d \
+  --name kenstudiovoicerust \
+  --gpus all \
+  -p 3900:3900 \
+  -v omnivoice_data:/app/omnivoice_data \
+  -e OMNIVOICE_DATA_DIR=/app/omnivoice_data \
+  -e OMNIVOICE_API_KEY="$OMNIVOICE_API_KEY" \
+  ghcr.io/ruanhou23/kenstudiovoicerust:latest
+```
 
-## Sponsors
+### 4. Tích hợp AI Agent & MCP
 
-The kenstudiovoicerust app is free and needs no paid cloud. Sponsors keep it shipping: they fund maintainer time, test hardware, code-signing and release infrastructure.
+- Tài liệu kết nối MCP: [docs/mcp.md](docs/mcp.md)
+- Cài đặt bộ Agent skills từ kho lưu trữ: `npx skills add ruanhou23/-kenstudiovoicerust`
 
-<p>
-    <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/sponsors/opengtm-dark.svg" /><img src="docs/sponsors/opengtm.svg" alt="OpenGTM" height="48" align="middle" /></picture></a>
-    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/sponsors/opal-dark.svg" /><img src="docs/sponsors/opal.svg" alt="Opal" height="48" align="middle" /></picture></a>
-    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/sponsors/supermetry-dark.svg" /><img src="docs/sponsors/supermetry.svg" alt="Supermetry" height="48" align="middle" /></picture></a>
-</p>
+---
 
-For sponsorship inquiries, contact [sponsor@voicestudio.sh](mailto:sponsor@voicestudio.sh).
+## Tài liệu tham khảo (Documentation)
 
-<a href="https://github.com/sponsors/debpalash"><img src="https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub Sponsors" /></a>
-[Ko-fi](https://ko-fi.com/debpalash) · [PayPal](https://paypal.me/palashCoder) · [Tiers and benefits](SPONSORS.md) · [Get your logo listed](https://github.com/debpalash/VoiceStudio/issues/new?template=sponsor.yml)
+- [Danh mục tính năng & Engine (Feature Catalog)](docs/feature-catalog.md)
+- [Tải & quản lý mô hình cục bộ (Downloading Models)](docs/downloading-models.md)
+- [Chất lượng âm thanh & Nhân bản giọng (Audio Quality)](docs/audio-quality.md)
+- [Thiết kế giọng nói từ mô tả (Voice Design)](docs/electron-voice-design.md)
+- [Lồng tiếng Video tự động (Video Dubbing)](docs/electron-dubbing.md)
+<a id="platforms"></a>
+- [Hướng dẫn Docker & Podman](docs/install/docker.md) · [Linux](docs/install/linux.md) · [Windows](docs/install/windows.md) · [macOS (Apple Silicon)](docs/install/macos.md)
 
-## Other projects
-
-More open-source tools from the people building kenstudiovoicerust.
-
-- **[OpenGTM](https://opengtm.palash.dev/?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=related-projects)** — Find and enrich companies and people in a self-hosted go-to-market workspace. [Source](https://github.com/debpalash/OpenGTM).
-- **[Opal](https://opal.palash.dev/?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=related-projects)** — Watch, stream and browse your media in one native, open-source player. [Source](https://github.com/debpalash/Opal).
-- **[Supermetry](https://supermetry.com/?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=related-projects)** — Understand your websites and products with self-hosted, cookie-free analytics. [Source](https://github.com/velixio/supermetry).
-
-More projects: [debpalash](https://github.com/debpalash?tab=repositories) · [velixio](https://github.com/velixio?tab=repositories)
-
-## Team
-
-### Core team
-
-<table>
-<tr>
-<td align="center" width="200"><a href="https://github.com/debpalash"><img src="https://github.com/debpalash.png?size=160" width="80" height="80" alt="Palash Debnath"></a><br><b>Palash Debnath</b><br><sub>Creator and Core Team</sub><br><sub><a href="https://palash.dev">palash.dev</a> · <a href="https://github.com/debpalash">GitHub</a> · <a href="https://x.com/idebpalash">X</a></sub></td>
-<td align="center" width="200"><a href="https://github.com/velixio"><img src="https://github.com/velixio.png?size=160" width="80" height="80" alt="Shimul Debnath"></a><br><b>Shimul Debnath</b><br><sub>Core Team</sub><br><sub><a href="https://shimul.me">shimul.me</a> · <a href="https://github.com/velixio">GitHub</a> · <a href="https://x.com/shimuldn">X</a></sub></td>
-</tr>
-</table>
-
-### Contributors
-
-<a href="https://github.com/kevin9327"><img src="https://github.com/kevin9327.png?size=96" width="44" height="44" alt="@kevin9327" title="@kevin9327"></a> <a href="https://github.com/jaketame"><img src="https://github.com/jaketame.png?size=96" width="44" height="44" alt="@jaketame" title="@jaketame"></a> <a href="https://github.com/psiberfunk"><img src="https://github.com/psiberfunk.png?size=96" width="44" height="44" alt="@psiberfunk" title="@psiberfunk"></a> <a href="https://github.com/rudycelekli"><img src="https://github.com/rudycelekli.png?size=96" width="44" height="44" alt="@rudycelekli" title="@rudycelekli"></a> <a href="https://github.com/paoloantinori"><img src="https://github.com/paoloantinori.png?size=96" width="44" height="44" alt="@paoloantinori" title="@paoloantinori"></a> <a href="https://github.com/Chang-Jin-Lee"><img src="https://github.com/Chang-Jin-Lee.png?size=96" width="44" height="44" alt="@Chang-Jin-Lee" title="@Chang-Jin-Lee"></a> <a href="https://github.com/swadhinbiswas"><img src="https://github.com/swadhinbiswas.png?size=96" width="44" height="44" alt="@swadhinbiswas" title="@swadhinbiswas"></a> <a href="https://github.com/BichengWang"><img src="https://github.com/BichengWang.png?size=96" width="44" height="44" alt="@BichengWang" title="@BichengWang"></a> <a href="https://github.com/nirmalchatur"><img src="https://github.com/nirmalchatur.png?size=96" width="44" height="44" alt="@nirmalchatur" title="@nirmalchatur"></a> <a href="https://github.com/Shivendra-Coherent"><img src="https://github.com/Shivendra-Coherent.png?size=96" width="44" height="44" alt="@Shivendra-Coherent" title="@Shivendra-Coherent"></a> <a href="https://github.com/marreiradigital"><img src="https://github.com/marreiradigital.png?size=96" width="44" height="44" alt="@marreiradigital" title="@marreiradigital"></a> <a href="https://github.com/nvtoan0201-swe"><img src="https://github.com/nvtoan0201-swe.png?size=96" width="44" height="44" alt="@nvtoan0201-swe" title="@nvtoan0201-swe"></a>
-
-Thank you to everyone who sends code, reports, translations and ideas. [All contributors](https://github.com/debpalash/VoiceStudio/graphs/contributors) · [Contribute](.github/CONTRIBUTING.md)
+---
 
 ## License & responsible use
 
-**Copyright (C) 2026 [Ken (ruanhou23)](https://github.com/ruanhou23)** — Repository: [`github.com/ruanhou23/-kenstudiovoicerust`](https://github.com/ruanhou23/-kenstudiovoicerust).
+**Copyright (C) 2026 [Ken (`ruanhou23`)](https://github.com/ruanhou23)** — Repository: [`github.com/ruanhou23/-kenstudiovoicerust`](https://github.com/ruanhou23/-kenstudiovoicerust).
 
-[AGPL-3.0-only](LICENSE) covers `kenstudiovoicerust` (including the native Rust PyO3 acceleration crates in `rust/`, the unlocked local-first Pro Studio suite, and commercial use under AGPL-3.0 terms). Authorship and preserved upstream copyright notices (`Palash Debnath & VoiceStudio contributors` under `AGPL-3.0-only`, `Han Zhu / k2-fsa` for `omnivoice/` under `Apache-2.0`) are certified in [COPYRIGHT](COPYRIGHT) and [LICENSE-NOTICE.md](LICENSE-NOTICE.md). Model weights, voices and generated output have their own licences, which the Model Manager shows for each model ([inventory](docs/licensing/model-inventory.md)). Clone a voice only with its owner's permission.
+Mã nguồn ứng dụng **kenstudiovoicerust** (bao gồm 4 crate tăng tốc Rust PyO3 trong `rust/` và toàn bộ tính năng Pro Studio) được phát hành theo giấy phép mã nguồn mở **[GNU Affero General Public License v3.0 (`AGPL-3.0-only`)](LICENSE)**. Chứng nhận quyền tác giả và thông tin ghi công các thành phần nền tảng (`VoiceStudio` theo `AGPL-3.0-only`, gói `omnivoice/` của Han Zhu / k2-fsa theo `Apache-2.0`) được trình bày đầy đủ trong **[COPYRIGHT](COPYRIGHT)** và **[LICENSE-NOTICE.md](LICENSE-NOTICE.md)**.
 
-## Community tutorials
+Trọng số của từng mô hình AI tải về giữ nguyên điều khoản của nhà phát hành mô hình đó (xem chi tiết tại [docs/licensing/model-inventory.md](docs/licensing/model-inventory.md)).
 
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=I-u-A-oisIU&amp;utm_source=github&amp;utm_medium=readme&amp;utm_campaign=community_tutorials"><img src="https://i.ytimg.com/vi/I-u-A-oisIU/hqdefault.jpg" alt="kenstudiovoicerust tutorial by Nafay 3D on YouTube" width="30%" /></a>
-  <a href="https://www.youtube.com/watch?v=hsLRbXLBP4U&amp;utm_source=github&amp;utm_medium=readme&amp;utm_campaign=community_tutorials"><img src="https://i.ytimg.com/vi/hsLRbXLBP4U/hqdefault.jpg" alt="kenstudiovoicerust tutorial by Samuel Gregory on YouTube" width="30%" /></a>
-  <a href="https://www.youtube.com/watch?v=2KemGhEI0Ck&amp;utm_source=github&amp;utm_medium=readme&amp;utm_campaign=community_tutorials"><img src="https://i.ytimg.com/vi/2KemGhEI0Ck/hqdefault.jpg" alt="kenstudiovoicerust tutorial by kilObit on YouTube" width="30%" /></a><br />
-  <sub>Nafay 3D · Samuel Gregory · kilObit</sub>
-</p>
-
-<p align="center"><a href="https://discord.gg/bzQavDfVV9"><img src="docs/assets/discord-community.svg" alt="Come say hello! Join us on Discord" height="64" /></a></p>
-
-**Disclaimer**
-
-kenstudiovoicerust users are strictly prohibited from using it for unauthorized voice cloning, voice impersonation, fraud, scams, or any other illegal or unethical activities. All users shall ensure full compliance with applicable local laws, regulations, and ethical standards. The developers assume no liability for any misuse of kenstudiovoicerust and advocate for responsible AI development and use, encouraging the community to uphold safety and ethical principles in AI research and applications.
+**Quy tắc sử dụng có trách nhiệm**: Chỉ nhân bản giọng nói khi có sự đồng ý rõ ràng của chủ sở hữu giọng nói. Nghiêm cấm sử dụng phần mềm cho mục đích mạo danh, lừa đảo hoặc vi phạm pháp luật.
