@@ -3,11 +3,15 @@
   "version": "0.0.0-electron",
   "private": true,
   "description": "kenstudiovoicerust desktop shell (Electron) - local voice cloning, no cloud.",
-  "homepage": "https://github.com/debpalash/VoiceStudio",
+  "homepage": "https://github.com/ruanhou23/-kenstudiovoicerust",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ruanhou23/-kenstudiovoicerust.git"
+  },
   "license": "AGPL-3.0-only",
   "author": {
-    "name": "VoiceStudio contributors",
-    "email": "hi@voicestudio.sh"
+    "name": "Ken (ruanhou23)",
+    "email": "ruanhou23@users.noreply.github.com"
   },
   "type": "module",
   "main": "./out/main/index.js",

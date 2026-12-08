@@ -2127,7 +2127,9 @@
     "model_terms": "Modellbedingungen",
     "model_related_sources": "Verwandte Quellen:",
     "self_check_attention_one": "{{count}} Prüfung fehlgeschlagen – siehe Hinweise oben.",
-    "self_check_attention_other": "{{count}} Prüfungen fehlgeschlagen – siehe Hinweise oben."
+    "self_check_attention_other": "{{count}} Prüfungen fehlgeschlagen – siehe Hinweise oben.",
+    "copyright_label": "Urheberrecht",
+    "license_label": "Lizenz"
   },
   "privacy": {
     "translator_online": "Übersetzer ist online: {{provider}}",

@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+// Copyright (C) 2026 Ken (ruanhou23) <ruanhou23@users.noreply.github.com>
+
 //! Python bindings for `backend/services/dub_qc.py`: generated from the signatures in `port.rs` by rust-anything.
 //! Regenerate with `rust-anything refresh` after changing them.
 

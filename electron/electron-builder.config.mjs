@@ -209,6 +209,7 @@ export default {
     { from: '../scripts/smoke_windows_rocm.py', to: 'scripts/smoke_windows_rocm.py' },
     { from: '../README.md', to: 'README.md' },
     { from: '../LICENSE', to: 'LICENSE' },
+    { from: '../COPYRIGHT', to: 'COPYRIGHT' },
     { from: '../LICENSE-NOTICE.md', to: 'LICENSE-NOTICE.md' },
     { from: '../config/app.json', to: 'config/app.json' },
     { from: '../config/analytics.json', to: 'config/analytics.json' },

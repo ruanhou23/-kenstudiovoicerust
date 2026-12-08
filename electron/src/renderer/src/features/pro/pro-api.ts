@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+// Copyright (C) 2026 Ken (ruanhou23) <ruanhou23@users.noreply.github.com>
+
 import { apiJson, apiPath, audioUrl } from '@/lib/api/client';
 
 export interface RecentGenerationItem {

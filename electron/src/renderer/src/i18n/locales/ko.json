@@ -2127,7 +2127,9 @@
     "model_terms": "모델 이용 약관",
     "model_related_sources": "관련 출처:",
     "self_check_attention_one": "검사 {{count}}개가 실패했습니다. 위의 안내를 확인하세요.",
-    "self_check_attention_other": "검사 {{count}}개가 실패했습니다. 위의 안내를 확인하세요."
+    "self_check_attention_other": "검사 {{count}}개가 실패했습니다. 위의 안내를 확인하세요.",
+    "copyright_label": "저작권",
+    "license_label": "라이선스"
   },
   "privacy": {
     "translator_online": "번역가가 온라인 상태입니다: {{provider}}",

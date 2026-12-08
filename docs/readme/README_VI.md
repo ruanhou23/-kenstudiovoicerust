@@ -563,7 +563,9 @@ Cảm ơn tất cả những người đã gửi mã, báo cáo, bản dịch v�
 
 ## Giấy phép và sử dụng có trách nhiệm
 
-[AGPL-3.0](../../LICENSE) áp dụng cho ứng dụng, bao gồm việc sử dụng thương mại theo các điều khoản của giấy phép. Trọng số mô hình, giọng nói và nội dung được tạo có giấy phép riêng, được trình quản lý mô hình hiển thị cho từng mô hình ([danh mục](../../docs/licensing/model-inventory.md)). Chỉ nhân bản giọng nói khi được chủ sở hữu cho phép. Chi tiết: [LICENSE-NOTICE.md](../../LICENSE-NOTICE.md).
+**Bản quyền © 2026 [Ken (ruanhou23)](https://github.com/ruanhou23)** — Kho mã nguồn: [`github.com/ruanhou23/-kenstudiovoicerust`](https://github.com/ruanhou23/-kenstudiovoicerust).
+
+[AGPL-3.0-only](../../LICENSE) áp dụng cho toàn bộ `kenstudiovoicerust` (bao gồm 4 crate tăng tốc Rust PyO3 trong `rust/`, bộ công cụ sản xuất Pro Studio mở khóa sẵn, và quyền sử dụng thương mại theo điều khoản AGPL-3.0). Chứng nhận quyền tác giả và ghi công mã nguồn nền tảng được ghi đầy đủ tại [COPYRIGHT](../../COPYRIGHT) và [LICENSE-NOTICE.md](../../LICENSE-NOTICE.md). Trọng số mô hình, giọng nói và nội dung được tạo có giấy phép riêng, được trình quản lý mô hình hiển thị cho từng mô hình ([danh mục](../../docs/licensing/model-inventory.md)). Chỉ nhân bản giọng nói khi được chủ sở hữu cho phép.
 
 <a id="community-tutorials"></a>
 

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+# Copyright (C) 2026 Ken (ruanhou23) <ruanhou23@users.noreply.github.com>
 """FastAPI router for Studio Production & Multi-GPU Worker capabilities (/pro/*)."""
 
 from __future__ import annotations

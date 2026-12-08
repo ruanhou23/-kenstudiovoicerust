@@ -2129,7 +2129,9 @@
     "model_terms": "Termos do modelo",
     "model_related_sources": "Fontes relacionadas:",
     "self_check_attention_one": "{{count}} verificação falhou — veja as dicas acima.",
-    "self_check_attention_other": "{{count}} verificações falharam — veja as dicas acima."
+    "self_check_attention_other": "{{count}} verificações falharam — veja as dicas acima.",
+    "copyright_label": "Direitos autorais",
+    "license_label": "Licença"
   },
   "privacy": {
     "translator_online": "O tradutor está online: {{provider}}",

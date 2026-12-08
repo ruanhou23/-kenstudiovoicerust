@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+# Copyright (C) 2026 Ken (ruanhou23) <ruanhou23@users.noreply.github.com>
 """Studio Production & Multi-GPU Worker features for kenstudiovoicerust.
 
 Provides five local-first studio capabilities backed by SQLite and OUTPUTS_DIR:

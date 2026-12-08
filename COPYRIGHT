@@ -1,0 +1,54 @@
+# COPYRIGHT & LICENSING CERTIFICATE — kenstudiovoicerust
+
+SPDX-License-Identifier: AGPL-3.0-only
+Repository: https://github.com/ruanhou23/-kenstudiovoicerust
+
+## 1. Primary Maintainer & New Works Copyright
+
+Copyright (C) 2026 Ken (ruanhou23) <ruanhou23@users.noreply.github.com>
+
+All original modifications, rebranding, native Rust PyO3 acceleration crates,
+and unlocked local-first Pro Studio capabilities in `kenstudiovoicerust` are
+copyrighted by **Ken (ruanhou23)** and distributed under the **GNU Affero
+General Public License, Version 3 (AGPL-3.0-only)**:
+
+- **Native Rust Acceleration Crates (`rust/`)**:
+  - `rust/text-rs` — High-throughput multilingual text normalization & chunking
+  - `rust/voice-design-rs` — Voice design attribute extraction & prompt synthesis
+  - `rust/ssml-lite-rs` — SSML-lite parser & prosody segment compiler
+  - `rust/dub-qc-rs` — Native Levenshtein / Word Error Rate (WER) QC engine
+- **Local-First Pro Studio Production Suite**:
+  - `backend/services/pro_studio.py` & `backend/api/routers/pro_studio.py`
+  - `electron/src/renderer/src/features/pro/*`
+  - Remote GPU Worker Pool, Batch Automation Memory & Reports, Approved
+    Revision Vault, Project Preflight QC, and Complete ZIP Delivery Packager.
+
+## 2. Preserved Upstream Copyright & Attribution Notices
+
+In compliance with Section 5 of the GNU Affero General Public License v3 and
+Section 4 of the Apache License 2.0, the following upstream copyright notices
+are retained for their respective foundational components:
+
+- **Application Foundation (`electron/`, `backend/`, `cli/`, `native/`)**:
+  Copyright (C) 2024-2026 Palash Debnath and VoiceStudio contributors.
+  Licensed under the GNU Affero General Public License v3 (`AGPL-3.0-only`).
+- **Core OmniVoice TTS Package (`omnivoice/`)**:
+  Copyright (C) Han Zhu and k2-fsa contributors.
+  Licensed under the Apache License, Version 2.0 (`Apache-2.0`, compatible
+  with `AGPL-3.0-only`).
+- **Desktop Shell Components (`electron/T3CODE-LICENSE.txt`)**:
+  Adapted components retain their original `MIT` license notice.
+
+## 3. License Grant & Network Source Obligation
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the **GNU Affero General Public License** as published by the Free
+Software Foundation, version 3 of the License (`AGPL-3.0-only`).
+
+If you modify `kenstudiovoicerust` and make the modified version available to
+users over a computer network, Section 13 of the AGPL-3.0 requires you to make
+the Complete Corresponding Source of your modified version available to those
+users under the same AGPL-3.0 terms.
+
+See [`LICENSE`](LICENSE) for the full, binding legal text and
+[`LICENSE-NOTICE.md`](LICENSE-NOTICE.md) for third-party model weight terms.

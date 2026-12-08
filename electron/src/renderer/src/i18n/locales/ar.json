@@ -2179,7 +2179,9 @@
     "self_check_attention_two": "فشل {{count}} فحص — راجع التلميحات أعلاه.",
     "self_check_attention_few": "فشلت {{count}} فحوصات — راجع التلميحات أعلاه.",
     "self_check_attention_many": "فشل {{count}} فحصًا — راجع التلميحات أعلاه.",
-    "self_check_attention_other": "فشل {{count}} فحص — راجع التلميحات أعلاه."
+    "self_check_attention_other": "فشل {{count}} فحص — راجع التلميحات أعلاه.",
+    "copyright_label": "Copyright",
+    "license_label": "License"
   },
   "privacy": {
     "translator_online": "المترجم متصل: {{provider}}",

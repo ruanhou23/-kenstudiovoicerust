@@ -1,7 +1,13 @@
 {
-  "name": "omnivoice-studio-monorepo",
+  "name": "kenstudiovoicerust-monorepo",
   "version": "0.5.9-beta.12",
   "license": "AGPL-3.0-only",
+  "author": "Ken (ruanhou23) <ruanhou23@users.noreply.github.com>",
+  "homepage": "https://github.com/ruanhou23/-kenstudiovoicerust",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ruanhou23/-kenstudiovoicerust.git"
+  },
   "private": true,
   "packageManager": "bun@1.4.2",
   "scripts": {

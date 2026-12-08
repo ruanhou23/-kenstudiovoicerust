@@ -2315,7 +2315,9 @@
     "model_terms": "Model terms",
     "model_related_sources": "Related sources:",
     "self_check_attention_one": "{{count}} check failed — see the hints above.",
-    "self_check_attention_other": "{{count}} checks failed — see the hints above."
+    "self_check_attention_other": "{{count}} checks failed — see the hints above.",
+    "copyright_label": "Copyright",
+    "license_label": "License"
   },
   "privacy": {
     "translator_online": "Online through {{provider}}",

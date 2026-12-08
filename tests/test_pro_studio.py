@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+# Copyright (C) 2026 Ken (ruanhou23) <ruanhou23@users.noreply.github.com>
 """End-to-end unit & router tests for the 5 Pro Studio capabilities (/pro/*)."""
 
 from __future__ import annotations

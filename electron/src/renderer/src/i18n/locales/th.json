@@ -2127,7 +2127,9 @@
     "model_terms": "เงื่อนไขของโมเดล",
     "model_related_sources": "แหล่งข้อมูลที่เกี่ยวข้อง:",
     "self_check_attention_one": "การตรวจสอบล้มเหลว {{count}} รายการ — ดูคำแนะนำด้านบน",
-    "self_check_attention_other": "การตรวจสอบล้มเหลว {{count}} รายการ — ดูคำแนะนำด้านบน"
+    "self_check_attention_other": "การตรวจสอบล้มเหลว {{count}} รายการ — ดูคำแนะนำด้านบน",
+    "copyright_label": "Copyright",
+    "license_label": "License"
   },
   "privacy": {
     "translator_online": "นักแปลออนไลน์อยู่: {{provider}}",

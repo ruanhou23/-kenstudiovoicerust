@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+// Copyright (C) 2026 Ken (ruanhou23) <ruanhou23@users.noreply.github.com>
+
 //! The Rust port of `backend/services/ssml_lite.py`.
 
 #![forbid(unsafe_code)]

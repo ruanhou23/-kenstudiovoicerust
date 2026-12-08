@@ -506,7 +506,7 @@ Upgrading from 0.5.3 or older (the Tauri app)? [Install the new app separately](
 | Phone apps | [iOS and Android](docs/mobile.md) |
 | Development | [Contributing](.github/CONTRIBUTING.md) ([sign the CLA](.github/CONTRIBUTING.md#contribution-licensing) before your first PR) · [Changelog](CHANGELOG.md) · [Code signing policy](docs/code-signing-policy.md) |
 
-Agent skills: `npx skills add debpalash/kenstudiovoicerust` (**voicestudio** for audio work, **voicestudio-maintainer** for the repo).
+Agent skills: `npx skills add ruanhou23/-kenstudiovoicerust` (**voicestudio** for audio work, **voicestudio-maintainer** for the repo).
 
 ## Sponsors
 
@@ -552,7 +552,9 @@ Thank you to everyone who sends code, reports, translations and ideas. [All cont
 
 ## License & responsible use
 
-[AGPL-3.0](LICENSE) covers the app, including commercial use under its terms. Model weights, voices and generated output have their own licences, which the Model Manager shows for each model ([inventory](docs/licensing/model-inventory.md)). Clone a voice only with its owner's permission. Details: [LICENSE-NOTICE.md](LICENSE-NOTICE.md).
+**Copyright (C) 2026 [Ken (ruanhou23)](https://github.com/ruanhou23)** — Repository: [`github.com/ruanhou23/-kenstudiovoicerust`](https://github.com/ruanhou23/-kenstudiovoicerust).
+
+[AGPL-3.0-only](LICENSE) covers `kenstudiovoicerust` (including the native Rust PyO3 acceleration crates in `rust/`, the unlocked local-first Pro Studio suite, and commercial use under AGPL-3.0 terms). Authorship and preserved upstream copyright notices (`Palash Debnath & VoiceStudio contributors` under `AGPL-3.0-only`, `Han Zhu / k2-fsa` for `omnivoice/` under `Apache-2.0`) are certified in [COPYRIGHT](COPYRIGHT) and [LICENSE-NOTICE.md](LICENSE-NOTICE.md). Model weights, voices and generated output have their own licences, which the Model Manager shows for each model ([inventory](docs/licensing/model-inventory.md)). Clone a voice only with its owner's permission.
 
 ## Community tutorials
 

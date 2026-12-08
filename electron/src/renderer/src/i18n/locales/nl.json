@@ -2127,7 +2127,9 @@
     "model_terms": "Modelvoorwaarden",
     "model_related_sources": "Gerelateerde bronnen:",
     "self_check_attention_one": "{{count}} controle mislukt — zie de tips hierboven.",
-    "self_check_attention_other": "{{count}} controles mislukt — zie de tips hierboven."
+    "self_check_attention_other": "{{count}} controles mislukt — zie de tips hierboven.",
+    "copyright_label": "Copyright",
+    "license_label": "License"
   },
   "privacy": {
     "translator_online": "Vertaler is online: {{provider}}",

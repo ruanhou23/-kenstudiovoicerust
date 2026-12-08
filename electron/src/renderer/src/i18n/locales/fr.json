@@ -2129,7 +2129,9 @@
     "model_terms": "Conditions du modèle",
     "model_related_sources": "Sources associées :",
     "self_check_attention_one": "{{count}} vérification a échoué — voir les conseils ci-dessus.",
-    "self_check_attention_other": "{{count}} vérifications ont échoué — voir les conseils ci-dessus."
+    "self_check_attention_other": "{{count}} vérifications ont échoué — voir les conseils ci-dessus.",
+    "copyright_label": "Droits d’auteur",
+    "license_label": "Licence"
   },
   "privacy": {
     "translator_online": "Le traducteur est en ligne : {{provider}}",

@@ -2127,7 +2127,9 @@
     "model_terms": "Ketentuan model",
     "model_related_sources": "Sumber terkait:",
     "self_check_attention_one": "{{count}} pemeriksaan gagal — lihat petunjuk di atas.",
-    "self_check_attention_other": "{{count}} pemeriksaan gagal — lihat petunjuk di atas."
+    "self_check_attention_other": "{{count}} pemeriksaan gagal — lihat petunjuk di atas.",
+    "copyright_label": "Copyright",
+    "license_label": "License"
   },
   "privacy": {
     "translator_online": "Penerjemah sedang online: {{provider}}",

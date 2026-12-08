@@ -2127,7 +2127,9 @@
     "model_terms": "Điều khoản mô hình",
     "model_related_sources": "Nguồn liên quan:",
     "self_check_attention_one": "{{count}} bước kiểm tra thất bại — xem gợi ý ở trên.",
-    "self_check_attention_other": "{{count}} bước kiểm tra thất bại — xem gợi ý ở trên."
+    "self_check_attention_other": "{{count}} bước kiểm tra thất bại — xem gợi ý ở trên.",
+    "copyright_label": "Bản quyền",
+    "license_label": "Giấy phép"
   },
   "privacy": {
     "translator_online": "Người dịch đang trực tuyến: {{provider}}",

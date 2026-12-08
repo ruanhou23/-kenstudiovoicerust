@@ -2127,7 +2127,9 @@
     "compute_device": "处理设备",
     "copy_diagnostics": "复制诊断信息",
     "gpu_active": "GPU 已启用",
-    "translator": "翻译引擎"
+    "translator": "翻译引擎",
+    "copyright_label": "版权",
+    "license_label": "许可证"
   },
   "privacy": {
     "translator_online": "通过 {{provider}} 在线翻译",

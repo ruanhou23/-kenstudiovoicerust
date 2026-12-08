@@ -2153,7 +2153,9 @@
     "self_check_attention_one": "{{count}} перевірка не пройшла — див. підказки вище.",
     "self_check_attention_few": "{{count}} перевірки не пройшли — див. підказки вище.",
     "self_check_attention_many": "{{count}} перевірок не пройшли — див. підказки вище.",
-    "self_check_attention_other": "{{count}} перевірки не пройшли — див. підказки вище."
+    "self_check_attention_other": "{{count}} перевірки не пройшли — див. підказки вище.",
+    "copyright_label": "Авторське право",
+    "license_label": "Ліцензія"
   },
   "privacy": {
     "translator_online": "Перекладач онлайн: {{provider}}",

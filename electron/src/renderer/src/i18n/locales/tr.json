@@ -2127,7 +2127,9 @@
     "model_terms": "Model koşulları",
     "model_related_sources": "İlgili kaynaklar:",
     "self_check_attention_one": "{{count}} denetim başarısız oldu — yukarıdaki ipuçlarına bakın.",
-    "self_check_attention_other": "{{count}} denetim başarısız oldu — yukarıdaki ipuçlarına bakın."
+    "self_check_attention_other": "{{count}} denetim başarısız oldu — yukarıdaki ipuçlarına bakın.",
+    "copyright_label": "Copyright",
+    "license_label": "License"
   },
   "privacy": {
     "translator_online": "Çevirmen çevrimiçi: {{provider}}",
