@@ -152,3 +152,25 @@ def score_dub(
             new_end=new_end,
         ))
     return results
+# >>> rust-anything: dub-qc-rs is on. `rust-anything disable ../../rust/dub-qc-rs` removes this block.
+def _rust_anything_dub_qc_rs():
+    import importlib, os, sys
+    mode = os.environ.get("RUST_ANYTHING_MODE")
+    if mode == "old" or os.environ.get("RUST_ANYTHING_UNIT_DUB_QC") == "original":
+        return
+    at = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../rust/dub-qc-rs/python"))
+    sys.path.insert(0, at)
+    try:
+        native = importlib.import_module("dub_qc_rs")
+    except ImportError:
+        if mode == "new":
+            raise
+        return
+    finally:
+        sys.path.remove(at)
+    globals().update({name: getattr(native, name) for name in ["word_error_rate"]})
+
+
+_rust_anything_dub_qc_rs()
+del _rust_anything_dub_qc_rs
+# <<< rust-anything: dub-qc-rs

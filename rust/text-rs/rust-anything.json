@@ -1,0 +1,80 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "omnivoice/utils/text.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "text-rs",
+  "exports": [
+    {
+      "name": "chunk_text_punctuation",
+      "file": "omnivoice/utils/text.py",
+      "line": 120,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "chunk_len",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "min_chunk_len",
+          "ts_type": "int | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "add_punctuation",
+      "file": "omnivoice/utils/text.py",
+      "line": 225,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "parse_pause_markers",
+      "file": "omnivoice/utils/text.py",
+      "line": 270,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "end_state": "bindings"
+}

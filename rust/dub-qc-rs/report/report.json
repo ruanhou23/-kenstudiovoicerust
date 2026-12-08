@@ -1,0 +1,46 @@
+{
+  "schema": "rust-anything/report@1",
+  "at": "2026-12-08T18:17:17Z",
+  "port": "cb8c2c9b130a8ece",
+  "crate_name": "dub-qc-rs",
+  "unit": "backend/services/dub_qc.py",
+  "language": "Python",
+  "language_id": "python",
+  "functions": [
+    "word_error_rate"
+  ],
+  "cases": 285,
+  "matched": 285,
+  "accepted": 0,
+  "comparison": "comparison: exact",
+  "speedup": 2.701280076757088,
+  "bench": [
+    {
+      "fn": "word_error_rate",
+      "cases": 285,
+      "original_ns": 3413.931936672596,
+      "rust_ns": 1263.8200555534593,
+      "speedup": 2.701280076757088
+    }
+  ],
+  "fallback_cases": 0,
+  "enabled": false,
+  "end_state": "bindings",
+  "kept": [
+    {
+      "name": "score_dub",
+      "file": "backend/services/dub_qc.py",
+      "line": 120,
+      "reason": "returns Python SegmentQC dataclass instances; calls Rust word_error_rate"
+    },
+    {
+      "name": "SegmentQC",
+      "file": "backend/services/dub_qc.py",
+      "line": 106,
+      "reason": "class: decorated with `@dataclass`, public class attribute `drift`, public class attribute `flagged`, public class attribute `new_end`, public class attribute `new_start`, public class attribute `recognized_text`, public class attribute `seg_id`, public class attribute `target_text`"
+    }
+  ],
+  "machine": "Intel(R) Core(TM) i3-10105F CPU @ 3.70GHz, 8 cores, Linux",
+  "markdown": "/home/ken/kenstudiovoicerust/rust/dub-qc-rs/report/REPORT.md",
+  "svg": "/home/ken/kenstudiovoicerust/rust/dub-qc-rs/report/card.svg"
+}

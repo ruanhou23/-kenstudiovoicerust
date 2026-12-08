@@ -1,0 +1,50 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "backend/services/dub_qc.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "dub-qc-rs",
+  "exports": [
+    {
+      "name": "word_error_rate",
+      "file": "backend/services/dub_qc.py",
+      "line": 89,
+      "params": [
+        {
+          "name": "reference",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "hypothesis",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "score_dub",
+      "file": "backend/services/dub_qc.py",
+      "line": 120,
+      "reason": "returns Python SegmentQC dataclass instances; calls Rust word_error_rate"
+    },
+    {
+      "name": "SegmentQC",
+      "file": "backend/services/dub_qc.py",
+      "line": 106,
+      "reason": "class: decorated with `@dataclass`, public class attribute `drift`, public class attribute `flagged`, public class attribute `new_end`, public class attribute `new_start`, public class attribute `recognized_text`, public class attribute `seg_id`, public class attribute `target_text`"
+    }
+  ],
+  "end_state": "bindings"
+}

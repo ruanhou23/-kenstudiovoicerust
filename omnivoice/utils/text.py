@@ -308,3 +308,25 @@ def parse_pause_markers(text):
         segments.append((tail, 0))
 
     return segments
+# >>> rust-anything: text-rs is on. `rust-anything disable ../../rust/text-rs` removes this block.
+def _rust_anything_text_rs():
+    import importlib, os, sys
+    mode = os.environ.get("RUST_ANYTHING_MODE")
+    if mode == "old" or os.environ.get("RUST_ANYTHING_UNIT_TEXT") == "original":
+        return
+    at = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../rust/text-rs/python"))
+    sys.path.insert(0, at)
+    try:
+        native = importlib.import_module("text_rs")
+    except ImportError:
+        if mode == "new":
+            raise
+        return
+    finally:
+        sys.path.remove(at)
+    globals().update({name: getattr(native, name) for name in ["chunk_text_punctuation", "add_punctuation", "parse_pause_markers"]})
+
+
+_rust_anything_text_rs()
+del _rust_anything_text_rs
+# <<< rust-anything: text-rs

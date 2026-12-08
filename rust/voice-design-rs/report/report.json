@@ -1,0 +1,48 @@
+{
+  "schema": "rust-anything/report@1",
+  "at": "2026-12-08T18:03:38Z",
+  "port": "93d7722d058c78f0",
+  "crate_name": "voice-design-rs",
+  "unit": "omnivoice/utils/voice_design.py",
+  "language": "Python",
+  "language_id": "python",
+  "functions": [
+    "sanitize_instruct",
+    "instruct_from_vd_states",
+    "heal_design_instruct"
+  ],
+  "cases": 458,
+  "matched": 458,
+  "accepted": 0,
+  "comparison": "comparison: exact",
+  "speedup": 3.6859281621718334,
+  "bench": [
+    {
+      "fn": "sanitize_instruct",
+      "cases": 39,
+      "original_ns": 6945.139377511772,
+      "rust_ns": 1513.2249358752285,
+      "speedup": 4.58962789527044
+    },
+    {
+      "fn": "instruct_from_vd_states",
+      "cases": 183,
+      "original_ns": 2197.126143917554,
+      "rust_ns": 685.9838602431771,
+      "speedup": 3.2028831452954103
+    },
+    {
+      "fn": "heal_design_instruct",
+      "cases": 236,
+      "original_ns": 2418.036928389413,
+      "rust_ns": 709.8080160753863,
+      "speedup": 3.4066069607934684
+    }
+  ],
+  "fallback_cases": 0,
+  "enabled": false,
+  "end_state": "bindings",
+  "machine": "Intel(R) Core(TM) i3-10105F CPU @ 3.70GHz, 8 cores, Linux",
+  "markdown": "/home/ken/kenstudiovoicerust/rust/voice-design-rs/report/REPORT.md",
+  "svg": "/home/ken/kenstudiovoicerust/rust/voice-design-rs/report/card.svg"
+}

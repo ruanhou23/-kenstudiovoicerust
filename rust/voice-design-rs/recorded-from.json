@@ -1,0 +1,27 @@
+{
+  "unit": "omnivoice/utils/voice_design.py",
+  "files": 1,
+  "fingerprint": "34aea6acbfe7fcec",
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false
+  },
+  "cases": 458,
+  "cases_hash": "9a4553341e01efb7",
+  "coverage": {
+    "lines": 67,
+    "reached": 66,
+    "files": [
+      {
+        "file": "omnivoice/utils/voice_design.py",
+        "lines": 67,
+        "reached": 66,
+        "missed": "74"
+      }
+    ]
+  },
+  "generated": 458,
+  "dropped": 0,
+  "inapplicable": 0
+}

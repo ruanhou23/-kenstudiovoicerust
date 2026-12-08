@@ -1,0 +1,40 @@
+{
+  "schema": "rust-anything/report@1",
+  "at": "2026-12-08T18:10:20Z",
+  "port": "bf48224811f413e1",
+  "crate_name": "ssml-lite-rs",
+  "unit": "backend/services/ssml_lite.py",
+  "language": "Python",
+  "language_id": "python",
+  "functions": [
+    "parse_ssml_lite",
+    "spell_out"
+  ],
+  "cases": 491,
+  "matched": 491,
+  "accepted": 0,
+  "comparison": "comparison: exact",
+  "speedup": 7.9612916540768275,
+  "bench": [
+    {
+      "fn": "parse_ssml_lite",
+      "cases": 240,
+      "original_ns": 10717.900160018007,
+      "rust_ns": 2135.3113703734484,
+      "speedup": 5.019361723411577
+    },
+    {
+      "fn": "spell_out",
+      "cases": 251,
+      "original_ns": 958977.7410109676,
+      "rust_ns": 75943.38536599574,
+      "speedup": 12.627534793048055
+    }
+  ],
+  "fallback_cases": 0,
+  "enabled": false,
+  "end_state": "bindings",
+  "machine": "Intel(R) Core(TM) i3-10105F CPU @ 3.70GHz, 8 cores, Linux",
+  "markdown": "/home/ken/kenstudiovoicerust/rust/ssml-lite-rs/report/REPORT.md",
+  "svg": "/home/ken/kenstudiovoicerust/rust/ssml-lite-rs/report/card.svg"
+}

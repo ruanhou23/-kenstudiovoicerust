@@ -1,0 +1,51 @@
+{
+  "schema": "rust-anything/report@1",
+  "at": "2026-12-08T17:59:00Z",
+  "port": "6ee5c7f0c20fb153",
+  "crate_name": "text-rs",
+  "unit": "omnivoice/utils/text.py",
+  "language": "Python",
+  "language_id": "python",
+  "functions": [
+    "chunk_text_punctuation",
+    "add_punctuation",
+    "parse_pause_markers"
+  ],
+  "cases": 518,
+  "matched": 518,
+  "accepted": 0,
+  "comparison": "comparison: exact",
+  "notes": [
+    "error messages not compared: 1 recorded error checked by class only (`record --messages` compares the text too)"
+  ],
+  "speedup": 2.1437492842899832,
+  "bench": [
+    {
+      "fn": "chunk_text_punctuation",
+      "cases": 256,
+      "original_ns": 2088.608718774291,
+      "rust_ns": 714.0015196864416,
+      "speedup": 2.925216069135983
+    },
+    {
+      "fn": "add_punctuation",
+      "cases": 231,
+      "original_ns": 945.1275049590857,
+      "rust_ns": 345.8451136147112,
+      "speedup": 2.732805720690347
+    },
+    {
+      "fn": "parse_pause_markers",
+      "cases": 31,
+      "original_ns": 1118.4693551470946,
+      "rust_ns": 907.5463632957392,
+      "speedup": 1.2324101559785796
+    }
+  ],
+  "fallback_cases": 0,
+  "enabled": false,
+  "end_state": "bindings",
+  "machine": "Intel(R) Core(TM) i3-10105F CPU @ 3.70GHz, 8 cores, Linux",
+  "markdown": "/home/ken/kenstudiovoicerust/rust/text-rs/report/REPORT.md",
+  "svg": "/home/ken/kenstudiovoicerust/rust/text-rs/report/card.svg"
+}

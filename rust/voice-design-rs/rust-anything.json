@@ -1,0 +1,74 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "omnivoice/utils/voice_design.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "voice-design-rs",
+  "exports": [
+    {
+      "name": "sanitize_instruct",
+      "file": "omnivoice/utils/voice_design.py",
+      "line": 99,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "instruct_from_vd_states",
+      "file": "omnivoice/utils/voice_design.py",
+      "line": 119,
+      "params": [
+        {
+          "name": "vd_states",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "heal_design_instruct",
+      "file": "omnivoice/utils/voice_design.py",
+      "line": 143,
+      "params": [
+        {
+          "name": "instruct",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "vd_states",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "end_state": "bindings"
+}
