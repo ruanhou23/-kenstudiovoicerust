@@ -117,6 +117,74 @@ _BASE_SCHEMA = """
         mode TEXT,
         created_at REAL
     );
+    CREATE TABLE IF NOT EXISTS studio_remote_workers (
+        id TEXT PRIMARY KEY,
+        name TEXT NOT NULL,
+        base_url TEXT NOT NULL,
+        api_token TEXT DEFAULT '',
+        enabled INTEGER DEFAULT 1,
+        status TEXT DEFAULT 'unknown',
+        gpu_name TEXT DEFAULT '',
+        vram_gb REAL DEFAULT 0,
+        latency_ms REAL DEFAULT NULL,
+        last_error TEXT DEFAULT '',
+        last_checked_at REAL DEFAULT NULL,
+        created_at REAL NOT NULL
+    );
+    CREATE TABLE IF NOT EXISTS studio_batch_rules (
+        id TEXT PRIMARY KEY,
+        name TEXT NOT NULL,
+        project_name TEXT DEFAULT 'studio',
+        output_subdir TEXT DEFAULT '',
+        naming_template TEXT NOT NULL,
+        default_voice TEXT DEFAULT 'default',
+        default_language TEXT DEFAULT 'Auto',
+        commercial_only INTEGER DEFAULT 0,
+        auto_preflight INTEGER DEFAULT 1,
+        created_at REAL NOT NULL,
+        updated_at REAL NOT NULL
+    );
+    CREATE TABLE IF NOT EXISTS studio_batch_reports (
+        id TEXT PRIMARY KEY,
+        title TEXT NOT NULL,
+        project_name TEXT NOT NULL,
+        rule_id TEXT DEFAULT NULL,
+        total_items INTEGER DEFAULT 0,
+        succeeded_items INTEGER DEFAULT 0,
+        failed_items INTEGER DEFAULT 0,
+        total_duration_s REAL DEFAULT 0,
+        report_json TEXT NOT NULL,
+        created_at REAL NOT NULL
+    );
+    CREATE TABLE IF NOT EXISTS studio_revisions (
+        id TEXT PRIMARY KEY,
+        project_name TEXT NOT NULL,
+        item_key TEXT NOT NULL,
+        version_num INTEGER NOT NULL,
+        generation_id TEXT DEFAULT NULL,
+        audio_filename TEXT NOT NULL,
+        sha256 TEXT DEFAULT '',
+        sample_rate INTEGER DEFAULT 0,
+        duration_seconds REAL DEFAULT 0,
+        text TEXT DEFAULT '',
+        voice_id TEXT DEFAULT '',
+        model_id TEXT DEFAULT '',
+        notes TEXT DEFAULT '',
+        approved INTEGER DEFAULT 0,
+        created_at REAL NOT NULL
+    );
+    CREATE TABLE IF NOT EXISTS studio_deliveries (
+        id TEXT PRIMARY KEY,
+        name TEXT NOT NULL,
+        project_name TEXT NOT NULL,
+        zip_filename TEXT NOT NULL,
+        item_count INTEGER DEFAULT 0,
+        total_bytes INTEGER DEFAULT 0,
+        total_duration_s REAL DEFAULT 0,
+        notes TEXT DEFAULT '',
+        manifest_json TEXT NOT NULL,
+        created_at REAL NOT NULL
+    );
     CREATE TABLE IF NOT EXISTS glossary_terms (
         id TEXT PRIMARY KEY,
         project_id TEXT NOT NULL,
